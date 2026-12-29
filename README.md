@@ -21,7 +21,7 @@
 </p>
 
 > [!WARNING]
-> **Archive.** Amazon Linux 2 reached end of life on 2025-06-30. Builds continue for existing
+> **Archive.** Amazon Linux 2 reached end of life on 2026-06-30. Builds continue for existing
 > workloads; use [Amazon Linux 2023](https://github.com/open-img-cloud/amazon-linux-2023) for new
 > deployments.
 
@@ -40,7 +40,7 @@ on a real OpenStack before it is published.
 | **Format** | qcow2, x86_64, root filesystem grown to the disk at first boot |
 | **Disk** | the image declares a 25 GB virtual disk: use a flavor with at least a 25 GB root disk |
 | **Version** | the upstream release, `2.0.<date>.<build>`, e.g. `2.0.20261109.1` ([all versions](https://images.openimages.cloud/amazon-linux-2/versions.json)) |
-| **Support** | end of life on 2025-06-30; kept for existing workloads |
+| **Support** | end of life on 2026-06-30; kept for existing workloads |
 
 ## Quick start
 
