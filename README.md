@@ -25,10 +25,10 @@
 > workloads; use [Amazon Linux 2023](https://github.com/open-img-cloud/amazon-linux-2023) for new
 > deployments.
 
-Amazon Linux 2 cloud image (qcow2) for **OpenStack** and **Proxmox**: the official AWS KVM
-image, verified, made ready for both clouds with the same rules as every
-[openimages.cloud](https://openimages.cloud) image, signed with Sigstore cosign and boot-tested
-on a real OpenStack before it is published.
+Amazon Linux 2 cloud image (qcow2) for **OpenStack** and **Proxmox**: the official AWS KVM image,
+verified, made ready for both clouds with the same rules as every
+[openimages.cloud](https://openimages.cloud) image, signed with Sigstore cosign and boot-tested on a
+real OpenStack before it becomes the `latest/` version.
 
 ## At a glance
 
@@ -93,6 +93,7 @@ cosign verify-blob "$F" --bundle "$F.bundle" \
 
 On top of the official image, and nothing else:
 
+- installs `qemu-guest-agent` (filesystem freeze for snapshots, IP reporting);
 - keeps `dhclient` running in the background (`PERSISTENT_DHCLIENT=yes`) with a 5 minute
   timeout: the stock network scripts try DHCP once for 60 seconds, and on clouds where DHCP is
   slow the instance never got an IPv4 address;
